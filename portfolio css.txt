@@ -1,0 +1,118 @@
+/* =========================
+FILE: styles.css
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 10px;
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 10px;
+}
+
+/* Header */
+header {
+  background: #f4f4f4;
+  border-bottom: 1px solid #ddd;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+}
+
+nav a:focus,
+nav a:hover {
+  outline: 2px solid #000;
+  outline-offset: 4px;
+}
+
+/* Sections */
+section {
+  padding: 2rem 0;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+/* Button */
+button,
+.btn {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  padding: 0.8rem 1.2rem;
+  text-decoration: none;
+}
+
+button:hover,
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Footer */
+footer {
+  background: #f4f4f4;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}
